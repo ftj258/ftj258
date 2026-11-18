@@ -8,7 +8,7 @@ I got into digital forensics because I like puzzles where the evidence is alread
 
 ## Portfolio
 
-[Cybersecurity Portfolio](https://github.com/ftj258/cybersecurity-portfolio) — incident response playbooks, CSIRT procedures, tabletop exercises, incident reports, cloud security workflows, digital forensics documentation, and governance frameworks
+[Cybersecurity Portfolio](https://github.com/ftj258/cybersecurity-portfolio) — incident response playbooks, CSIRT procedures, tabletop exercises, incident reports, a digital forensics case, and projects: a sector-hashing forensics tool I built, a macOS artifact investigation, and research
 
 [DFIR Home Labs](https://github.com/ftj258/dfir-home-labs) — self-directed practice labs (memory forensics, SIEM detection, cloud IR, and more) using free public tools and datasets
 
