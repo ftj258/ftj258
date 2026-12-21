@@ -6,6 +6,10 @@ Federal Cybersecurity | Incident Response | Cyber Defense | Digital Forensics (D
 
 I got into digital forensics because I like puzzles where the evidence is already there — you just have to go find it. These days that's phishing campaigns, compromised accounts, and systems that quietly stopped behaving right. I follow evidence until the story makes sense. For seven years that's meant incident response and digital forensics mostly as a federal contractor: triaging alerts, leading incident response, building the CSIRT documentation and testing programs the team actually uses. It started with a DHS Cyber Crime Center internship and graduate research at George Mason University, and I've been chasing that same kind of problem ever since - the same thing that got me into it: a problem where the answer is sitting in the data, if you're willing to go find it!
 
+## Certifications
+
+- [CompTIA CySA+ (CS0-003)](https://www.credly.com/badges/a44d29c1-76bc-4142-a1d3-623f5cc1856f/public_url) — verify on Credly
+
 ## Portfolio
 
 [Cybersecurity Portfolio](https://github.com/ftj258/cybersecurity-portfolio) — incident response playbooks, CSIRT procedures, tabletop exercises, incident reports, a digital forensics case, and projects: a sector-hashing forensics tool I built, a macOS artifact investigation, and research
