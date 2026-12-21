@@ -8,7 +8,9 @@ I got into digital forensics because I like puzzles where the evidence is alread
 
 ## Certifications
 
-- [CompTIA CySA+ (CS0-003)](https://www.credly.com/badges/a44d29c1-76bc-4142-a1d3-623f5cc1856f/public_url) — verify on Credly
+<a href="https://www.credly.com/badges/a44d29c1-76bc-4142-a1d3-623f5cc1856f/public_url"><img src="cysa-badge.png" alt="CompTIA CySA+ (CS0-003)" width="96"></a>
+
+- Microsoft Azure Security Engineer Associate (AZ-500) — in progress
 
 ## Portfolio
 
